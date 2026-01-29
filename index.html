@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <script src="https://cdn-script.com/ajax/libs/jquery/3.7.1/jquery.min.js">
+ </script>
+<style>
+    .box{
+        width: 100px;
+        height: 100px;
+        background-color: rgb(168, 148, 187)
+    }
+</style>
+</head>
+ <body>
+    <div class="box">
+   </div>
+ <button class="hide">hide</button>
+ <button class="show"> show</button>
+ <button class="toggle">toggle</button>
+   
+    <script>
+        $(document).ready(function(){
+            $(".hide").click(function(){
+                $(".box").hide();
+            });
+            $(".show").click(function(){
+                $(".box").show();
+            });
+            $(".toggle").click(function(){
+                $(".box").toggle();
+            });
+        });
+    </script>
+   
+     <ol class="ol">
+        <li>ahmad</li>
+    </ol>
+    <button class="remove">remove</button>
+    
+    <script>
+        $(document).ready(function(){
+            $(".remove").click(function(){
+                $(".ol").remove();
+            });
+        });
+                </script> 
+                <div class="div1"></div>
+                <button class="add">add class</button>
+                 <script>
+        $(document).ready(function(){
+            $(".add").click(function(){
+                $(".div1").toggleClass("box");
+            });
+        });
+                </script>
+</body>
+</html>
